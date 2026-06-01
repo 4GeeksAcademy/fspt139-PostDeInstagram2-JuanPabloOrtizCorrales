@@ -1,0 +1,71 @@
+* {
+    background-color: #121212;
+    color: white;
+    
+    
+}
+
+.post-completo {
+    margin: 0 auto;
+    width: 900px;
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.foto-perfil-icono {
+    width: 100px;
+
+}
+
+.post-body {
+    display: flex;
+}
+
+
+
+.iconos {
+    display: flex;
+    justify-content: space-between;
+}
+
+.icono-guardar {
+    margin-left: auto;
+    margin-top: 10px;
+
+}
+
+.iconos-lcs {
+    margin-top: 10px;
+
+}
+
+.icon-size {
+    font-size: 20px;
+}
+
+.imagen-principal {
+    width: 100%;
+    margin: 10px 0px 10px 0px;
+}
+
+.cuenta {
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.titulo {
+    display: flex;
+}
+
+.contenedor-icono-opciones {
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 20px;
+}
+.icono-opciones {
+    margin-right: 10px;
+}
+
